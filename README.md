@@ -10,6 +10,10 @@
 
 By Md Toki Tazwar. Free, for Rhino 8 and Rhino 9 on Windows.
 
+[![Download for Rhino 8 and 9](https://img.shields.io/badge/Download%20for%20Rhino%208%20and%209-2463EB?style=for-the-badge)](https://github.com/tokiarch/1HopHighlight/releases/download/v1.2.0/1HopHighlight-1.2.0.gha)
+
+**Easiest:** type `PackageManager` in Rhino, search for 1HopHighlight, click Install and restart Rhino. If you download the file instead, follow the steps under [Installation](#installation).
+
 ![Inputs in blue and outputs in pink, with glow and dashed boxes](images/2-Glow-and-boxes.png)
 
 ## How to use
