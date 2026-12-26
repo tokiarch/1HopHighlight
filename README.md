@@ -58,3 +58,5 @@ Also on [food4Rhino](https://www.food4rhino.com/en/app/1hophighlight).
 ## Licence
 
 Proprietary and free to use. The source code is not included here. Copyright (c) 2026 Md Toki Tazwar.
+
+Built with the help of Claude, an AI model by Anthropic.
